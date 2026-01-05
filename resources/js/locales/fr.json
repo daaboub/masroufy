@@ -1,0 +1,351 @@
+{
+    "app_name": "Masroufy",
+    
+    "nav": {
+        "dashboard": "Tableau de bord",
+        "expenses": "Dépenses",
+        "categories": "Catégories",
+        "budgets": "Budgets",
+        "insights": "Analyses",
+        "reports": "Rapports",
+        "settings": "Paramètres",
+        "logout": "Déconnexion",
+        "repository": "Dépôt",
+        "documentation": "Documentation"
+    },
+    
+    "dashboard": {
+        "title": "Tableau de bord",
+        "welcome": "Bon retour!",
+        "overview": "Voici un aperçu de vos dépenses",
+        "this_month": "Ce mois",
+        "last_month": "Mois dernier",
+        "this_week": "Cette semaine",
+        "today": "Aujourd'hui",
+        "total_expenses": "Dépenses totales",
+        "total_transactions": "Total transactions",
+        "categories_count": "Catégories",
+        "vs_last_month": "vs mois dernier",
+        "expenses_by_category": "Dépenses par catégorie",
+        "recent_expenses": "Dépenses récentes",
+        "monthly_trend": "Tendance mensuelle",
+        "no_expenses_yet": "Aucune dépense enregistrée",
+        "start_tracking": "Commencez à suivre vos dépenses",
+        "add_expense": "Ajouter une dépense",
+        "view_all": "Voir tout",
+        "no_data": "Aucune donnée disponible"
+    },
+    
+    "common": {
+        "save": "Enregistrer",
+        "cancel": "Annuler",
+        "delete": "Supprimer",
+        "edit": "Modifier",
+        "create": "Créer",
+        "back": "Retour",
+        "saving": "Enregistrement...",
+        "required": "requis",
+        "optional": "facultatif",
+        "required_fields_note": "Tous les champs marqués d'un * sont obligatoires.",
+        "uncategorized": "Non catégorisé",
+        "confirm_delete": "Êtes-vous sûr ?"
+    },
+    
+    "expenses": {
+        "title": "Dépenses",
+        "new_expense": "Nouvelle dépense",
+        "record_new_expense": "Enregistrer une nouvelle dépense",
+        "expense_name": "Nom de la dépense (Anglais)",
+        "expense_name_ar": "Nom de la dépense (Arabe)",
+        "expense_name_fr": "Nom de la dépense (Français)",
+        "expense_name_placeholder": "ex: Grocery shopping, Coffee, Uber ride...",
+        "expense_name_ar_placeholder": "مثال: تسوق البقالة، قهوة، أوبر...",
+        "expense_name_fr_placeholder": "ex: Courses, Café, Uber...",
+        "amount": "Montant",
+        "category": "Catégorie",
+        "select_category": "Sélectionner une catégorie",
+        "date": "Date",
+        "notes": "Notes",
+        "notes_optional": "Notes (facultatif)",
+        "notes_placeholder": "Ajouter une note sur cette dépense...",
+        "save_expense": "Enregistrer la dépense",
+        "expense_recorded": "Dépense enregistrée avec succès.",
+        "no_expenses": "Aucune dépense enregistrée",
+        "add_first_expense": "Ajouter votre première dépense",
+        "recent_expenses": "Dépenses récentes",
+        "showing_expenses": "Affichage de {{from}} à {{to}} sur {{total}} dépenses",
+        "track_manage_expenses": "Suivez et gérez vos dépenses",
+        "edit_expense": "Modifier la dépense",
+        "delete_confirm": "Cette action est irréversible. Cette dépense sera définitivement supprimée."
+    },
+    
+    "categories": {
+        "title": "Catégories",
+        "new_category": "Nouvelle catégorie",
+        "create_new_category": "Créer une nouvelle catégorie",
+        "category_name": "Nom de la catégorie (Anglais)",
+        "category_name_ar": "Nom de la catégorie (Arabe)",
+        "category_name_fr": "Nom de la catégorie (Français)",
+        "category_name_placeholder": "ex: Food, Transportation, Entertainment...",
+        "category_name_ar_placeholder": "ex: طعام، مواصلات، ترفيه...",
+        "category_name_fr_placeholder": "ex: Alimentation, Transport, Divertissement...",
+        "icon": "Icône (facultatif)",
+        "icon_placeholder": "ex: 🍔, 🚗, 🎬 (emoji ou texte)",
+        "icon_help": "Vous pouvez utiliser un emoji ou un texte court comme icône pour cette catégorie.",
+        "save_category": "Enregistrer la catégorie",
+        "category_created": "Catégorie créée avec succès.",
+        "no_categories": "Aucune catégorie créée",
+        "create_first_category": "Créer votre première catégorie",
+        "manage_categories": "Gérer vos catégories de dépenses",
+        "expense_count": "{{count}} dépense",
+        "expense_count_plural": "{{count}} dépenses",
+        "edit_category": "Modifier la catégorie",
+        "delete_confirm": "Cette action est irréversible. Cette catégorie sera définitivement supprimée."
+    },
+    
+    "validation": {
+        "expense_name_required": "Le nom de la dépense est requis.",
+        "expense_name_max": "Le nom de la dépense ne peut pas dépasser 255 caractères.",
+        "amount_required": "Le montant de la dépense est requis.",
+        "amount_gt": "Le montant de la dépense doit être supérieur à zéro.",
+        "category_required": "Veuillez sélectionner une catégorie.",
+        "category_invalid": "La catégorie sélectionnée est invalide.",
+        "date_required": "La date de la dépense est requise.",
+        "date_future": "La date de la dépense ne peut pas être dans le futur.",
+        "category_name_required": "Le nom de la catégorie est requis.",
+        "category_name_max": "Le nom de la catégorie ne peut pas dépasser 255 caractères.",
+        "category_name_unique": "Vous avez déjà une catégorie avec ce nom."
+    },
+    
+    "auth": {
+        "login": "Connexion",
+        "register": "S'inscrire",
+        "email": "E-mail",
+        "password": "Mot de passe",
+        "confirm_password": "Confirmer le mot de passe",
+        "remember_me": "Se souvenir de moi",
+        "forgot_password": "Mot de passe oublié ?",
+        "name": "Nom"
+    },
+    
+    "language": {
+        "title": "Langue",
+        "english": "Anglais",
+        "french": "Français",
+        "arabic": "Arabe"
+    },
+    
+    "budgets": {
+        "title": "Budgets",
+        "new_budget": "Nouveau budget",
+        "create_budget": "Créer un budget",
+        "manage_budgets": "Gérez vos budgets de dépenses",
+        "amount": "Montant du budget",
+        "month": "Mois",
+        "category": "Catégorie",
+        "category_optional": "Catégorie (facultatif)",
+        "global_budget": "Budget global",
+        "select_category": "Sélectionnez une catégorie (laissez vide pour global)",
+        "save_budget": "Enregistrer le budget",
+        "no_budgets": "Aucun budget créé",
+        "create_first_budget": "Créez votre premier budget",
+        "spent": "Dépensé",
+        "remaining": "Restant",
+        "of": "sur",
+        "status_ok": "En bonne voie",
+        "status_warning": "Attention (80%+)",
+        "status_exceeded": "Dépassé!",
+        "delete_budget": "Supprimer le budget",
+        "budget_for": "Budget pour",
+        "all_categories": "Toutes les catégories",
+        "planned": "Prévu",
+        "actual": "Réel",
+        "difference": "Différence",
+        "savings": "Économies",
+        "overspending": "Dépassement",
+        "feedback_saved": "Vous avez économisé {{amount}} sur {{category}} ce mois",
+        "feedback_saved_global": "Vous avez économisé {{amount}} ce mois",
+        "feedback_exceeded": "Vous avez dépassé votre budget {{category}} de {{amount}}",
+        "feedback_exceeded_global": "Vous avez dépassé votre budget de {{amount}}",
+        "feedback_on_track": "Vous êtes en bonne voie avec votre budget {{category}}",
+        "feedback_on_track_global": "Vous êtes en bonne voie avec votre budget",
+        "budget_comparison": "Budget vs Réel",
+        "edit_budget": "Modifier le budget"
+    },
+    
+    "insights": {
+        "title": "Analyses Intelligentes",
+        "subtitle": "Analyse personnalisée de vos habitudes de dépenses",
+        "this_month": "Ce mois-ci",
+        "last_month": "Le mois dernier",
+        "change": "Variation",
+        "no_insights": "Pas encore d'analyses",
+        "no_insights_desc": "Ajoutez plus de dépenses pour obtenir des analyses personnalisées",
+        "alerts": "Alertes",
+        "alerts_desc": "Problèmes nécessitant votre attention",
+        "warnings": "Avertissements",
+        "warnings_desc": "Points à surveiller",
+        "achievements": "Réussites",
+        "achievements_desc": "Vos victoires financières ce mois-ci",
+        "observations": "Observations",
+        "observations_desc": "Tendances intéressantes dans vos dépenses",
+        "messages": {
+            "category_breakdown": "{{category}} représente {{percentage}}% de vos dépenses ce mois",
+            "category_increased": "{{category}} a augmenté de {{percentage}}% par rapport au mois dernier",
+            "category_decreased": "{{category}} a diminué de {{percentage}}% par rapport au mois dernier",
+            "budget_exceeded": "Vous avez dépassé votre budget {{category}} de {{amount}}",
+            "budget_warning": "{{count}} budget(s) approchent la limite (80%+)",
+            "frequent_exceed": "Vous dépassez souvent le budget {{category}}",
+            "spending_decreased": "Vos dépenses ont diminué de {{percentage}}% - vous avez économisé {{amount}}",
+            "spending_increased": "Vos dépenses ont augmenté de {{percentage}}% - {{amount}} de plus que le mois dernier",
+            "good_control": "Bon contrôle du budget ce mois-ci !",
+            "high_expenses": "{{count}} dépenses sont nettement au-dessus de la moyenne",
+            "weekend_spending": "Les dépenses du week-end ({{weekend}}/jour) sont plus élevées que les jours de semaine ({{weekday}}/jour)"
+        }
+    },
+    
+    "reports": {
+        "title": "Rapports",
+        "description": "Générez et exportez vos rapports financiers mensuels",
+        "select_month": "Sélectionner le mois",
+        "export_pdf": "Exporter PDF",
+        "export_excel": "Exporter Excel",
+        "total_expenses": "Total des Dépenses",
+        "transactions": "Transactions",
+        "previous_month": "Mois Précédent",
+        "categories_used": "Catégories Utilisées",
+        "this_month": "Ce mois",
+        "comparison": "Pour comparaison",
+        "active_categories": "Catégories actives",
+        "vs_last_month": "vs mois dernier",
+        "no_change": "Pas de changement",
+        "category_breakdown": "Répartition par Catégorie",
+        "category_breakdown_desc": "Dépenses distribuées par catégorie",
+        "budgets_overview": "Aperçu des Budgets",
+        "budgets_overview_desc": "État des budgets pour ce mois",
+        "transactions_count": "transactions",
+        "no_data": "Aucune dépense enregistrée pour ce mois",
+        "no_budgets": "Aucun budget défini pour ce mois",
+        "global_budget": "Budget Global",
+        "remaining": "{{amount}} restant",
+        "exceeded_by": "Dépassé de {{amount}}",
+        "status": {
+            "ok": "En Bonne Voie",
+            "warning": "Attention",
+            "exceeded": "Dépassé"
+        }
+    },
+
+    "landing": {
+        "nav": {
+            "features": "Fonctionnalités",
+            "how_it_works": "Comment ça marche",
+            "for_who": "Pour qui",
+            "login": "Connexion",
+            "register": "Commencer"
+        },
+        "hero": {
+            "title": "Prenez le Contrôle de Vos Dépenses",
+            "title_highlight": "Facilement",
+            "subtitle": "La manière intelligente de suivre vos dépenses, définir des budgets et atteindre vos objectifs financiers. Simple, puissant et gratuit pour commencer.",
+            "cta_primary": "Commencer Gratuitement",
+            "cta_secondary": "Voir Comment Ça Marche",
+            "stats": {
+                "users": "Utilisateurs Actifs",
+                "transactions": "Transactions Suivies",
+                "savings": "Argent Économisé"
+            }
+        },
+        "features": {
+            "title": "Tout Ce Dont Vous Avez Besoin pour",
+            "title_highlight": "Maîtriser Vos Finances",
+            "subtitle": "Des fonctionnalités puissantes conçues pour vous aider à comprendre et contrôler vos habitudes de dépenses",
+            "list": {
+                "track": {
+                    "title": "Suivez Vos Dépenses",
+                    "description": "Enregistrez vos dépenses en quelques secondes. Catégorisez, ajoutez des notes et ne perdez jamais la trace de votre argent."
+                },
+                "categories": {
+                    "title": "Catégories Intelligentes",
+                    "description": "Voyez exactement où va votre argent avec une catégorisation automatique et des répartitions visuelles."
+                },
+                "statistics": {
+                    "title": "Statistiques Détaillées",
+                    "description": "Tendances hebdomadaires et mensuelles, graphiques et analyses pour comprendre vos habitudes."
+                },
+                "budgets": {
+                    "title": "Budgets & Alertes",
+                    "description": "Définissez des limites de dépenses et soyez notifié avant de les dépasser. Restez en contrôle automatiquement."
+                },
+                "insights": {
+                    "title": "Analyses Intelligentes",
+                    "description": "Des recommandations basées sur l'IA pour vous aider à économiser plus et dépenser plus intelligemment."
+                },
+                "export": {
+                    "title": "Exporter des Rapports",
+                    "description": "Téléchargez des rapports PDF et Excel professionnels pour vos archives ou votre comptable."
+                }
+            }
+        },
+        "how_it_works": {
+            "title": "Simple comme",
+            "title_highlight": "1-2-3",
+            "subtitle": "Commencez en quelques minutes et prenez le contrôle de vos finances dès aujourd'hui",
+            "steps": {
+                "step1": {
+                    "number": "01",
+                    "title": "Ajoutez Vos Dépenses",
+                    "description": "Enregistrez rapidement vos dépenses quotidiennes avec notre interface intuitive. Montant, catégorie et notes en quelques secondes."
+                },
+                "step2": {
+                    "number": "02",
+                    "title": "Analysez Vos Dépenses",
+                    "description": "Visualisez de beaux graphiques et analyses qui montrent exactement où va votre argent chaque semaine et mois."
+                },
+                "step3": {
+                    "number": "03",
+                    "title": "Contrôlez Votre Budget",
+                    "description": "Définissez des budgets, recevez des alertes et prenez des décisions financières plus intelligentes basées sur des données réelles."
+                }
+            }
+        },
+        "target_users": {
+            "title": "Conçu pour",
+            "title_highlight": "Tout le Monde",
+            "subtitle": "Que vous gériez vos finances personnelles ou une entreprise, Masroufy s'adapte à vos besoins",
+            "users": {
+                "individuals": {
+                    "title": "Particuliers",
+                    "description": "Suivez vos dépenses personnelles, épargnez pour vos objectifs et développez de meilleures habitudes financières."
+                },
+                "freelancers": {
+                    "title": "Freelances",
+                    "description": "Séparez les dépenses professionnelles et personnelles, suivez les coûts des projets et préparez vos impôts."
+                },
+                "businesses": {
+                    "title": "Petites Entreprises",
+                    "description": "Surveillez les coûts opérationnels, gérez les budgets et générez des rapports pour les parties prenantes."
+                },
+                "families": {
+                    "title": "Familles",
+                    "description": "Gérez les dépenses du foyer ensemble, définissez des budgets familiaux et enseignez l'argent aux enfants."
+                }
+            }
+        },
+        "cta": {
+            "title": "Prêt à Prendre le Contrôle ?",
+            "subtitle": "Rejoignez des milliers d'utilisateurs qui ont transformé leurs habitudes financières avec Masroufy. Plan gratuit disponible, aucune carte de crédit requise.",
+            "button": "Créer Votre Compte Gratuit",
+            "features": {
+                "free": "Plan gratuit pour toujours",
+                "no_card": "Aucune carte de crédit requise",
+                "setup": "Configuration en 2 minutes"
+            }
+        },
+        "footer": {
+            "tagline": "Votre compagnon de finances personnelles. Suivez, analysez et contrôlez vos dépenses facilement.",
+            "made_with": "Fait avec",
+            "in": "au Maroc"
+        }
+    }
+}

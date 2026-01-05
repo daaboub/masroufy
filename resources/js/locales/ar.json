@@ -1,0 +1,351 @@
+{
+    "app_name": "مصروفي",
+    
+    "nav": {
+        "dashboard": "لوحة التحكم",
+        "expenses": "المصروفات",
+        "categories": "الفئات",
+        "budgets": "الميزانيات",
+        "insights": "تحليلات",
+        "reports": "التقارير",
+        "settings": "الإعدادات",
+        "logout": "تسجيل الخروج",
+        "repository": "المستودع",
+        "documentation": "التوثيق"
+    },
+    
+    "dashboard": {
+        "title": "لوحة التحكم",
+        "welcome": "مرحباً بعودتك!",
+        "overview": "إليك نظرة عامة على مصروفاتك",
+        "this_month": "هذا الشهر",
+        "last_month": "الشهر الماضي",
+        "this_week": "هذا الأسبوع",
+        "today": "اليوم",
+        "total_expenses": "إجمالي المصروفات",
+        "total_transactions": "إجمالي المعاملات",
+        "categories_count": "الفئات",
+        "vs_last_month": "مقارنة بالشهر الماضي",
+        "expenses_by_category": "المصروفات حسب الفئة",
+        "recent_expenses": "آخر المصروفات",
+        "monthly_trend": "الاتجاه الشهري",
+        "no_expenses_yet": "لا توجد مصروفات مسجلة بعد",
+        "start_tracking": "ابدأ بتتبع مصروفاتك",
+        "add_expense": "إضافة مصروف",
+        "view_all": "عرض الكل",
+        "no_data": "لا توجد بيانات"
+    },
+    
+    "common": {
+        "save": "حفظ",
+        "cancel": "إلغاء",
+        "delete": "حذف",
+        "edit": "تعديل",
+        "create": "إنشاء",
+        "back": "رجوع",
+        "saving": "جاري الحفظ...",
+        "required": "مطلوب",
+        "optional": "اختياري",
+        "required_fields_note": "جميع الحقول المميزة بـ * مطلوبة.",
+        "uncategorized": "غير مصنف",
+        "confirm_delete": "هل أنت متأكد؟"
+    },
+    
+    "expenses": {
+        "title": "المصروفات",
+        "new_expense": "مصروف جديد",
+        "record_new_expense": "تسجيل مصروف جديد",
+        "expense_name": "اسم المصروف (بالإنجليزية)",
+        "expense_name_ar": "اسم المصروف (بالعربية)",
+        "expense_name_fr": "اسم المصروف (بالفرنسية)",
+        "expense_name_placeholder": "مثال: Grocery shopping, Coffee, Uber ride...",
+        "expense_name_ar_placeholder": "مثال: تسوق البقالة، قهوة، أوبر...",
+        "expense_name_fr_placeholder": "مثال: Courses, Café, Uber...",
+        "amount": "المبلغ",
+        "category": "الفئة",
+        "select_category": "اختر فئة",
+        "date": "التاريخ",
+        "notes": "ملاحظات",
+        "notes_optional": "ملاحظات (اختياري)",
+        "notes_placeholder": "أضف ملاحظة حول هذا المصروف...",
+        "save_expense": "حفظ المصروف",
+        "expense_recorded": "تم تسجيل المصروف بنجاح.",
+        "no_expenses": "لا توجد مصروفات مسجلة",
+        "add_first_expense": "أضف أول مصروف لك",
+        "recent_expenses": "المصروفات الأخيرة",
+        "showing_expenses": "عرض {{from}} إلى {{to}} من {{total}} مصروف",
+        "track_manage_expenses": "تتبع وإدارة مصروفاتك",
+        "edit_expense": "تعديل المصروف",
+        "delete_confirm": "هذا الإجراء لا يمكن التراجع عنه. سيتم حذف هذا المصروف نهائياً."
+    },
+    
+    "categories": {
+        "title": "الفئات",
+        "new_category": "فئة جديدة",
+        "create_new_category": "إنشاء فئة جديدة",
+        "category_name": "اسم الفئة (بالإنجليزية)",
+        "category_name_ar": "اسم الفئة (بالعربية)",
+        "category_name_fr": "اسم الفئة (بالفرنسية)",
+        "category_name_placeholder": "مثال: Food, Transportation, Entertainment...",
+        "category_name_ar_placeholder": "مثال: طعام، مواصلات، ترفيه...",
+        "category_name_fr_placeholder": "مثال: Alimentation, Transport, Divertissement...",
+        "icon": "أيقونة (اختياري)",
+        "icon_placeholder": "مثال: 🍔، 🚗، 🎬 (رمز تعبيري أو نص)",
+        "icon_help": "يمكنك استخدام رمز تعبيري أو نص قصير كأيقونة لهذه الفئة.",
+        "save_category": "حفظ الفئة",
+        "category_created": "تم إنشاء الفئة بنجاح.",
+        "no_categories": "لا توجد فئات",
+        "create_first_category": "أنشئ أول فئة لك",
+        "manage_categories": "إدارة فئات المصروفات",
+        "expense_count": "{{count}} مصروف",
+        "expense_count_plural": "{{count}} مصروفات",
+        "edit_category": "تعديل الفئة",
+        "delete_confirm": "هذا الإجراء لا يمكن التراجع عنه. سيتم حذف هذه الفئة نهائياً."
+    },
+    
+    "validation": {
+        "expense_name_required": "اسم المصروف مطلوب.",
+        "expense_name_max": "لا يمكن أن يتجاوز اسم المصروف 255 حرفاً.",
+        "amount_required": "مبلغ المصروف مطلوب.",
+        "amount_gt": "يجب أن يكون مبلغ المصروف أكبر من صفر.",
+        "category_required": "يرجى اختيار فئة.",
+        "category_invalid": "الفئة المختارة غير صالحة.",
+        "date_required": "تاريخ المصروف مطلوب.",
+        "date_future": "لا يمكن أن يكون تاريخ المصروف في المستقبل.",
+        "category_name_required": "اسم الفئة مطلوب.",
+        "category_name_max": "لا يمكن أن يتجاوز اسم الفئة 255 حرفاً.",
+        "category_name_unique": "لديك فئة بهذا الاسم بالفعل."
+    },
+    
+    "auth": {
+        "login": "تسجيل الدخول",
+        "register": "التسجيل",
+        "email": "البريد الإلكتروني",
+        "password": "كلمة المرور",
+        "confirm_password": "تأكيد كلمة المرور",
+        "remember_me": "تذكرني",
+        "forgot_password": "نسيت كلمة المرور؟",
+        "name": "الاسم"
+    },
+    
+    "language": {
+        "title": "اللغة",
+        "english": "الإنجليزية",
+        "french": "الفرنسية",
+        "arabic": "العربية"
+    },
+    
+    "budgets": {
+        "title": "الميزانيات",
+        "new_budget": "ميزانية جديدة",
+        "create_budget": "إنشاء ميزانية",
+        "manage_budgets": "إدارة ميزانيات إنفاقك",
+        "amount": "مبلغ الميزانية",
+        "month": "الشهر",
+        "category": "الفئة",
+        "category_optional": "الفئة (اختياري)",
+        "global_budget": "ميزانية شاملة",
+        "select_category": "اختر فئة (اترك فارغاً للميزانية الشاملة)",
+        "save_budget": "حفظ الميزانية",
+        "no_budgets": "لا توجد ميزانيات بعد",
+        "create_first_budget": "أنشئ أول ميزانية لك",
+        "spent": "المصروف",
+        "remaining": "المتبقي",
+        "of": "من",
+        "status_ok": "في المسار",
+        "status_warning": "تحذير (+80%)",
+        "status_exceeded": "تجاوز!",
+        "delete_budget": "حذف الميزانية",
+        "budget_for": "ميزانية",
+        "all_categories": "جميع الفئات",
+        "planned": "المخطط",
+        "actual": "الفعلي",
+        "difference": "الفرق",
+        "savings": "المدخرات",
+        "overspending": "الإنفاق الزائد",
+        "feedback_saved": "وفرت {{amount}} في {{category}} هذا الشهر",
+        "feedback_saved_global": "وفرت {{amount}} هذا الشهر",
+        "feedback_exceeded": "تجاوزت ميزانية {{category}} بـ {{amount}}",
+        "feedback_exceeded_global": "تجاوزت ميزانيتك بـ {{amount}}",
+        "feedback_on_track": "أنت على المسار الصحيح مع ميزانية {{category}}",
+        "feedback_on_track_global": "أنت على المسار الصحيح مع ميزانيتك",
+        "budget_comparison": "الميزانية مقابل الفعلي",
+        "edit_budget": "تعديل الميزانية"
+    },
+    
+    "insights": {
+        "title": "تحليلات ذكية",
+        "subtitle": "تحليل شخصي لعادات إنفاقك",
+        "this_month": "هذا الشهر",
+        "last_month": "الشهر الماضي",
+        "change": "التغيير",
+        "no_insights": "لا توجد تحليلات بعد",
+        "no_insights_desc": "أضف المزيد من المصروفات للحصول على تحليلات شخصية",
+        "alerts": "تنبيهات",
+        "alerts_desc": "مشاكل تحتاج انتباهك",
+        "warnings": "تحذيرات",
+        "warnings_desc": "أمور يجب مراقبتها",
+        "achievements": "إنجازات",
+        "achievements_desc": "نجاحاتك المالية هذا الشهر",
+        "observations": "ملاحظات",
+        "observations_desc": "أنماط مثيرة في إنفاقك",
+        "messages": {
+            "category_breakdown": "{{category}} يمثل {{percentage}}% من مصروفاتك هذا الشهر",
+            "category_increased": "{{category}} زاد بنسبة {{percentage}}% مقارنة بالشهر الماضي",
+            "category_decreased": "{{category}} انخفض بنسبة {{percentage}}% مقارنة بالشهر الماضي",
+            "budget_exceeded": "تجاوزت ميزانية {{category}} بـ {{amount}}",
+            "budget_warning": "{{count}} ميزانية تقترب من الحد (80%+)",
+            "frequent_exceed": "غالباً ما تتجاوز ميزانية {{category}}",
+            "spending_decreased": "إنفاقك انخفض بنسبة {{percentage}}% - وفرت {{amount}}",
+            "spending_increased": "إنفاقك زاد بنسبة {{percentage}}% - {{amount}} أكثر من الشهر الماضي",
+            "good_control": "تحكم جيد في الميزانية هذا الشهر!",
+            "high_expenses": "{{count}} مصروفات أعلى بكثير من المتوسط",
+            "weekend_spending": "إنفاق عطلة نهاية الأسبوع ({{weekend}}/يوم) أعلى من أيام الأسبوع ({{weekday}}/يوم)"
+        }
+    },
+    
+    "reports": {
+        "title": "التقارير",
+        "description": "قم بإنشاء وتصدير تقاريرك المالية الشهرية",
+        "select_month": "اختر الشهر",
+        "export_pdf": "تصدير PDF",
+        "export_excel": "تصدير Excel",
+        "total_expenses": "إجمالي المصروفات",
+        "transactions": "المعاملات",
+        "previous_month": "الشهر السابق",
+        "categories_used": "الفئات المستخدمة",
+        "this_month": "هذا الشهر",
+        "comparison": "للمقارنة",
+        "active_categories": "الفئات النشطة",
+        "vs_last_month": "مقابل الشهر الماضي",
+        "no_change": "لا تغيير",
+        "category_breakdown": "توزيع الفئات",
+        "category_breakdown_desc": "المصروفات موزعة حسب الفئة",
+        "budgets_overview": "نظرة عامة على الميزانيات",
+        "budgets_overview_desc": "حالة الميزانيات لهذا الشهر",
+        "transactions_count": "معاملات",
+        "no_data": "لا توجد مصروفات مسجلة لهذا الشهر",
+        "no_budgets": "لا توجد ميزانيات محددة لهذا الشهر",
+        "global_budget": "الميزانية العامة",
+        "remaining": "متبقي {{amount}}",
+        "exceeded_by": "تجاوز بـ {{amount}}",
+        "status": {
+            "ok": "على المسار",
+            "warning": "تحذير",
+            "exceeded": "متجاوز"
+        }
+    },
+
+    "landing": {
+        "nav": {
+            "features": "الميزات",
+            "how_it_works": "كيف يعمل",
+            "for_who": "لمن",
+            "login": "تسجيل الدخول",
+            "register": "ابدأ الآن"
+        },
+        "hero": {
+            "title": "تحكم في مصروفاتك",
+            "title_highlight": "بسهولة",
+            "subtitle": "الطريقة الذكية لتتبع الإنفاق، وضع الميزانيات، وتحقيق أهدافك المالية. بسيط، قوي، ومجاني للبدء.",
+            "cta_primary": "ابدأ مجاناً",
+            "cta_secondary": "شاهد كيف يعمل",
+            "stats": {
+                "users": "مستخدم نشط",
+                "transactions": "معاملة متتبعة",
+                "savings": "أموال موفرة"
+            }
+        },
+        "features": {
+            "title": "كل ما تحتاجه",
+            "title_highlight": "لإتقان أموالك",
+            "subtitle": "ميزات قوية مصممة لمساعدتك على فهم والتحكم في عادات إنفاقك",
+            "list": {
+                "track": {
+                    "title": "تتبع المصروفات اليومية",
+                    "description": "سجل مصروفاتك في ثوانٍ. صنّف، أضف ملاحظات، ولا تفقد أثر أموالك أبداً."
+                },
+                "categories": {
+                    "title": "فئات ذكية",
+                    "description": "اعرف بالضبط أين تذهب أموالك مع التصنيف التلقائي والتفصيلات المرئية."
+                },
+                "statistics": {
+                    "title": "إحصائيات مفصلة",
+                    "description": "اتجاهات أسبوعية وشهرية، رسوم بيانية، وتحليلات لفهم أنماط إنفاقك."
+                },
+                "budgets": {
+                    "title": "ميزانيات وتنبيهات",
+                    "description": "حدد حدود الإنفاق واحصل على إشعارات قبل تجاوزها. ابقَ متحكماً تلقائياً."
+                },
+                "insights": {
+                    "title": "تحليلات ذكية",
+                    "description": "توصيات مدعومة بالذكاء الاصطناعي لمساعدتك على التوفير أكثر والإنفاق بذكاء."
+                },
+                "export": {
+                    "title": "تصدير التقارير",
+                    "description": "حمّل تقارير PDF و Excel احترافية لسجلاتك أو محاسبك."
+                }
+            }
+        },
+        "how_it_works": {
+            "title": "بسيط مثل",
+            "title_highlight": "١-٢-٣",
+            "subtitle": "ابدأ في دقائق وتحكم في أموالك اليوم",
+            "steps": {
+                "step1": {
+                    "number": "٠١",
+                    "title": "أضف مصروفاتك",
+                    "description": "سجل مصروفاتك اليومية بسرعة مع واجهتنا البديهية. المبلغ، الفئة، والملاحظات في ثوانٍ."
+                },
+                "step2": {
+                    "number": "٠٢",
+                    "title": "حلل إنفاقك",
+                    "description": "شاهد رسوماً بيانية جميلة وتحليلات تظهر بالضبط أين تذهب أموالك كل أسبوع وشهر."
+                },
+                "step3": {
+                    "number": "٠٣",
+                    "title": "تحكم في ميزانيتك",
+                    "description": "حدد ميزانيات، احصل على تنبيهات، واتخذ قرارات مالية أذكى بناءً على بيانات حقيقية."
+                }
+            }
+        },
+        "target_users": {
+            "title": "مصمم",
+            "title_highlight": "للجميع",
+            "subtitle": "سواء كنت تدير أموالك الشخصية أو تدير عملاً تجارياً، مصروفي يتكيف مع احتياجاتك",
+            "users": {
+                "individuals": {
+                    "title": "الأفراد",
+                    "description": "تتبع المصروفات الشخصية، وفّر لأهدافك، وابنِ عادات مالية أفضل."
+                },
+                "freelancers": {
+                    "title": "المستقلون",
+                    "description": "افصل بين مصروفات العمل والشخصية، تتبع تكاليف المشاريع، واستعد للضرائب."
+                },
+                "businesses": {
+                    "title": "الأعمال الصغيرة",
+                    "description": "راقب التكاليف التشغيلية، أدر الميزانيات، وأنشئ تقارير لأصحاب المصلحة."
+                },
+                "families": {
+                    "title": "العائلات",
+                    "description": "أدر مصروفات المنزل معاً، حدد ميزانيات عائلية، وعلّم الأطفال عن المال."
+                }
+            }
+        },
+        "cta": {
+            "title": "مستعد للتحكم؟",
+            "subtitle": "انضم لآلاف المستخدمين الذين غيروا عاداتهم المالية مع مصروفي. خطة مجانية متاحة، لا حاجة لبطاقة ائتمان.",
+            "button": "أنشئ حسابك المجاني",
+            "features": {
+                "free": "خطة مجانية للأبد",
+                "no_card": "لا حاجة لبطاقة ائتمان",
+                "setup": "إعداد في دقيقتين"
+            }
+        },
+        "footer": {
+            "tagline": "رفيقك المالي الشخصي. تتبع، حلل، وتحكم في مصروفاتك بسهولة.",
+            "made_with": "صنع بـ",
+            "in": "في المغرب"
+        }
+    }
+}
